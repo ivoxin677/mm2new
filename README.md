@@ -26192,7 +26192,7 @@ function FlingFeature.install(context)
 			local humanoid = own and own:FindFirstChildOfClass("Humanoid")
 			local ownRoot = own and own:FindFirstChild("HumanoidRootPart")
 			local canFling = context.configuration.autoFlingSheriff and active and humanoid and ownRoot and humanoid.Health > 0
-				and environment.tick() - roundAt >= 4 and not state.active
+				and environment.tick() - roundAt >= 5 and not state.active
 			if canFling then
 				for _, player in context.players:GetPlayers() do
 					local role = roles[player.Name]
